@@ -1,82 +1,5 @@
 [
   {
-    "title": "The Rat Utopia Experiment",
-    "date": "2026-10-05",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Rat Utopia Experiment w/ TBA, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261005.html"
-  },
-  {
-    "title": "zzzahara",
-    "date": "2026-10-06",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "zzzahara w/ Faerybabyy, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261006.html"
-  },
-  {
-    "title": "The Spiral Electric",
-    "date": "2026-10-07",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Spiral Electric w/ Fake Your Own Death, Silent Pictures — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261007.html"
-  },
-  {
-    "title": "Casa Sue�o",
-    "date": "2026-10-08",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Casa Sue�o w/ Ray Yeh, Rituals of Mine — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261008.html"
-  },
-  {
-    "title": "Bit Brigade Performs \"Mega Man II\" + \"Castlevania\" + \"Tetris\" LIVE",
-    "date": "2026-10-09",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Bit Brigade Performs \"Mega Man II\" + \"Castlevania\" + \"Tetris\" LIVE w/ Bit Brigade, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261009.html"
-  },
-  {
-    "title": "Juicebumps",
-    "date": "2026-10-10",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Juicebumps w/ Fake Fruit, Diesel Dudes — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261010.html"
-  },
-  {
-    "title": "Let's Go Bowling",
-    "date": "2026-10-11",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Let's Go Bowling w/ Reducers SF, The Odd Numbers, Soulciter — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261011.html"
-  },
-  {
     "title": "Triclops!",
     "date": "2026-10-12",
     "time": "9:00 PM",
@@ -207,6 +130,17 @@
     "genre": "live music",
     "description": "Castle w/ Nite, Three Towers — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261025.html"
+  },
+  {
+    "title": "Blue Bear School of Music presents... All Star Band Fall Showcase",
+    "date": "2026-10-25",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Blue Bear School of Music presents... All Star Band Fall Showcase w/ Blue Bear School of Music presents... All Star Band Fall Showcase, A showcase of the talent of Blue Bear students, A showcase of the talent of Blue Bear students — live at Bottom of",
+    "link": "https://www.bottomofthehill.com/calendar.html"
   },
   {
     "title": "The Dystopian Theatre Tour",
@@ -416,6 +350,17 @@
     "genre": "live music",
     "description": "Finish Ticket w/ Picture Atlantic, Field Medic — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261116.html"
+  },
+  {
+    "title": "Warp",
+    "date": "2026-11-17",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Warp w/ Dinner Date, Crosswords — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261117.html"
   },
   {
     "title": "Mild Universe",
