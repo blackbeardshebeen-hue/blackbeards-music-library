@@ -1,82 +1,5 @@
 [
   {
-    "title": "Triclops!",
-    "date": "2026-10-12",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Triclops! w/ Wife, Gumby's Junk — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261012.html"
-  },
-  {
-    "title": "Wolves of Glendale",
-    "date": "2026-10-13",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Wolves of Glendale w/ TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261013.html"
-  },
-  {
-    "title": "Ee",
-    "date": "2026-10-14",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Ee w/ Punxsutawney, Spa — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261014.html"
-  },
-  {
-    "title": "Imperial Teen",
-    "date": "2026-10-15",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Imperial Teen w/ Kids on a Crime Spree, Crows, of, of, Poundsign, pennywhistle park, Track Star, Poundsign, pennywhistle park, Track Star — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261015.html"
-  },
-  {
-    "title": "The Seshen",
-    "date": "2026-10-16",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Seshen w/ Sweet Lew, Cardboard People — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261016.html"
-  },
-  {
-    "title": "heavens to betsy",
-    "date": "2026-10-17",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "heavens to betsy w/ TBA, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261017.html"
-  },
-  {
-    "title": "heavens to betsy",
-    "date": "2026-10-18",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "heavens to betsy w/ TBA, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261018.html"
-  },
-  {
     "title": "Kepi Ghoulie Electric",
     "date": "2026-10-21",
     "time": "9:00 PM",
@@ -462,6 +385,17 @@
     "link": "http://www.bottomofthehill.com/20261129.html"
   },
   {
+    "title": "Fat, Evil Children",
+    "date": "2026-12-01",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Fat, Evil Children w/ TBA, TBA — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261201.html"
+  },
+  {
     "title": "Emo Night Karaoke",
     "date": "2026-12-02",
     "time": "9:00 PM",
@@ -482,6 +416,17 @@
     "genre": "live music",
     "description": "Hazzard's Cure w/ Genghis Bong and friends, Supernaut — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261203.html"
+  },
+  {
+    "title": "Ultra Q",
+    "date": "2026-12-04",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Ultra Q w/ Cross Stitch — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261204.html"
   },
   {
     "title": "Sonny & His Rhinestone Sunsets",
@@ -528,6 +473,17 @@
     "link": "http://www.bottomofthehill.com/20261212.html"
   },
   {
+    "title": "The Velvet Teen",
+    "date": "2026-12-15",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "The Velvet Teen w/ Shutups, Pocket Full of Crumbs — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261215.html"
+  },
+  {
     "title": "Christopher Owens",
     "date": "2026-12-17",
     "time": "9:00 PM",
@@ -537,6 +493,17 @@
     "genre": "live music",
     "description": "Christopher Owens w/ TBA, TBA — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261217.html"
+  },
+  {
+    "title": "Two Gallants",
+    "date": "2026-12-18",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Two Gallants w/ TBA, TBA — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261218.html"
   },
   {
     "title": "Voodoo Dolly",
