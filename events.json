@@ -1,71 +1,5 @@
 [
   {
-    "title": "Kepi Ghoulie Electric",
-    "date": "2026-10-21",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Kepi Ghoulie Electric w/ The Bloodtypes, Pussy Velour — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261021.html"
-  },
-  {
-    "title": "Fabio Frizzi",
-    "date": "2026-10-22",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Fabio Frizzi w/ Ethan McCarthy — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261022.html"
-  },
-  {
-    "title": "K.Flay",
-    "date": "2026-10-23",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "K.Flay live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261023.html"
-  },
-  {
-    "title": "K.Flay",
-    "date": "2026-10-24",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "K.Flay live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261024.html"
-  },
-  {
-    "title": "Castle",
-    "date": "2026-10-25",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Castle w/ Nite, Three Towers — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261025.html"
-  },
-  {
-    "title": "Blue Bear School of Music presents... All Star Band Fall Showcase",
-    "date": "2026-10-25",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Blue Bear School of Music presents... All Star Band Fall Showcase w/ Blue Bear School of Music presents... All Star Band Fall Showcase, A showcase of the talent of Blue Bear students, A showcase of the talent of Blue Bear students — live at Bottom of",
-    "link": "https://www.bottomofthehill.com/calendar.html"
-  },
-  {
     "title": "The Dystopian Theatre Tour",
     "date": "2026-10-27",
     "time": "9:00 PM",
@@ -251,6 +185,17 @@
     "genre": "live music",
     "description": "The Avengers w/ Pansy Division — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261114.html"
+  },
+  {
+    "title": "McAllister Music Studio Kids Music Festival",
+    "date": "2026-11-14",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "McAllister Music Studio Kids Music Festival w/ McAllister Music Studio Kids Music Festival, A showcase of the talent of McAllister Muisc Studio students, A showcase of the talent of McAllister Muisc Studio students — live at Bottom of the Hill, SF.",
+    "link": "https://www.bottomofthehill.com/calendar.html"
   },
   {
     "title": "Finish Ticket",
@@ -440,6 +385,17 @@
     "link": "http://www.bottomofthehill.com/20261205.html"
   },
   {
+    "title": "Spencer Noble",
+    "date": "2026-12-06",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Spencer Noble w/ Nina Durango, Arcade 9, MC Stefan Aronson, / BlckSpkz — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261206.html"
+  },
+  {
     "title": "Makeout Reef",
     "date": "2026-12-08",
     "time": "9:00 PM",
@@ -471,6 +427,17 @@
     "genre": "live music",
     "description": "Hot Lunch w/ Drunk Horse, Hightower — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261212.html"
+  },
+  {
+    "title": "El Vez & the Centuries",
+    "date": "2026-12-13",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "El Vez & the Centuries w/ Rip Room, / Sid Presley — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261213.html"
   },
   {
     "title": "The Velvet Teen",
@@ -526,5 +493,71 @@
     "genre": "live music",
     "description": "Swingin' Utters w/ Western Addiction, Seized Up — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261223.html"
+  },
+  {
+    "title": "Top Secret Robot Alliance",
+    "date": "2026-12-26",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Top Secret Robot Alliance w/ Electric Machine Gun Tits, Varona, Luke Sweeney, Henry Thayer, Matt Jaffe, ... and more — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261226.html"
+  },
+  {
+    "title": "Mark Eitzel",
+    "date": "2026-12-27",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Mark Eitzel w/ Funeral Cake, Strange Cities, Devoted Fans, Cowboy Beauty Queen, Sunday Artist, ... and more — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261227.html"
+  },
+  {
+    "title": "Man or Astro-man?",
+    "date": "2026-12-28",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Man or Astro-man? w/ The Subsonics, / Fuzz — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261228.html"
+  },
+  {
+    "title": "Man or Astro-man?",
+    "date": "2026-12-29",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Man or Astro-man? w/ The Subsonics, / Sid Presley — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261229.html"
+  },
+  {
+    "title": "Shannon Shaw",
+    "date": "2026-12-30",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Shannon Shaw w/ Tino Drima, / Foodcourt, / Sasquatch Borracho — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261230.html"
+  },
+  {
+    "title": "Shannon Shaw",
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Shannon Shaw w/ Will Sprott, / Sid Presley, / Classic Bar Music — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261231.html"
   }
 ]
