@@ -1,71 +1,5 @@
 [
   {
-    "title": "The Dystopian Theatre Tour",
-    "date": "2026-10-27",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Dystopian Theatre Tour w/ Slothrust, Um, Jennifer? — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261027.html"
-  },
-  {
-    "title": "The Dystopian Theatre Tour",
-    "date": "2026-10-28",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Dystopian Theatre Tour w/ Slothrust, Um, Jennifer? — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261028.html"
-  },
-  {
-    "title": "A Pre-Halloween Bash and costume contest",
-    "date": "2026-10-29",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "A Pre-Halloween Bash and costume contest w/ Astro Zombies, Rusty Chains, Caution, members of Omnigone and Switchblade Riot, Minds Eye — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261029.html"
-  },
-  {
-    "title": "Temptation",
-    "date": "2026-10-30",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Temptation w/ Dead Souls, Flippy Floppy — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261030.html"
-  },
-  {
-    "title": "The Mummies",
-    "date": "2026-10-31",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Mummies w/ Balzac, Big Nate — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261031.html"
-  },
-  {
-    "title": "The Mutants",
-    "date": "2026-11-01",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Mutants w/ Short Dogs Grow, Fuzz Attack — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261101.html"
-  },
-  {
     "title": "Sex Mex",
     "date": "2026-11-03",
     "time": "9:00 PM",
@@ -514,6 +448,17 @@
     "city": "san francisco",
     "genre": "live music",
     "description": "Mark Eitzel w/ Funeral Cake, Strange Cities, Devoted Fans, Cowboy Beauty Queen, Sunday Artist, ... and more — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261227.html"
+  },
+  {
+    "title": "TBA",
+    "date": "2026-12-27",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "TBA w/ Devoted Fans, Funeral Cake, Sweetwater Black, Strange Cities, Sunday Artist, Mark Eitzel, Indianna Hale, Cowboy Beauty Queen — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261227.html"
   },
   {
