@@ -1,71 +1,5 @@
 [
   {
-    "title": "Sex Mex",
-    "date": "2026-11-03",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Sex Mex w/ TBA, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261103.html"
-  },
-  {
-    "title": "Team Dresch",
-    "date": "2026-11-04",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Team Dresch w/ The Third Sex, Longstocking — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261104.html"
-  },
-  {
-    "title": "Team Dresch",
-    "date": "2026-11-05",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Team Dresch w/ The Third Sex, Longstocking — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261105.html"
-  },
-  {
-    "title": "Loquat",
-    "date": "2026-11-06",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Loquat w/ Halou, Steilacoom — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261106.html"
-  },
-  {
-    "title": "Southern Culture On The Skids",
-    "date": "2026-11-07",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Southern Culture On The Skids w/ Van Goat — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261107.html"
-  },
-  {
-    "title": "Armand Hammer",
-    "date": "2026-11-08",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Armand Hammer w/ TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261108.html"
-  },
-  {
     "title": "Hit The Lights",
     "date": "2026-11-10",
     "time": "9:00 PM",
@@ -374,6 +308,17 @@
     "link": "http://www.bottomofthehill.com/20261213.html"
   },
   {
+    "title": "eggcorn",
+    "date": "2026-12-13",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "eggcorn w/ Meredith Edgar, Minor Birds — live at Bottom of the Hill, SF.",
+    "link": "https://www.bottomofthehill.com/calendar.html"
+  },
+  {
     "title": "The Velvet Teen",
     "date": "2026-12-15",
     "time": "9:00 PM",
@@ -407,6 +352,17 @@
     "link": "http://www.bottomofthehill.com/20261218.html"
   },
   {
+    "title": "Just Friends",
+    "date": "2026-12-20",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Just Friends w/ Carpool Tunnel, Bones Shredder — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261220.html"
+  },
+  {
     "title": "Voodoo Dolly",
     "date": "2026-12-21",
     "time": "9:00 PM",
@@ -416,6 +372,17 @@
     "genre": "live music",
     "description": "Voodoo Dolly w/ The Reptile House, Debased — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261221.html"
+  },
+  {
+    "title": "The Hooks",
+    "date": "2026-12-22",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "The Hooks w/ The Greasy Gills, The Ultra Sounds — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261222.html"
   },
   {
     "title": "Swingin' Utters",
