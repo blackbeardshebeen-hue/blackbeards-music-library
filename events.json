@@ -1,93 +1,5 @@
 [
   {
-    "title": "Hit The Lights",
-    "date": "2026-11-10",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Hit The Lights w/ Forever Came Calling, Fox Royale — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261110.html"
-  },
-  {
-    "title": "lowercase",
-    "date": "2026-11-11",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "lowercase w/ TBA, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261111.html"
-  },
-  {
-    "title": "Maus Haus",
-    "date": "2026-11-12",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Maus Haus w/ Battlehooch, Otoliths — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261112.html"
-  },
-  {
-    "title": "Jon Spencer",
-    "date": "2026-11-13",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Jon Spencer w/ TBA, Fuckwolf — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261113.html"
-  },
-  {
-    "title": "The Avengers",
-    "date": "2026-11-14",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Avengers w/ Pansy Division — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261114.html"
-  },
-  {
-    "title": "McAllister Music Studio Kids Music Festival",
-    "date": "2026-11-14",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "McAllister Music Studio Kids Music Festival w/ McAllister Music Studio Kids Music Festival, A showcase of the talent of McAllister Muisc Studio students, A showcase of the talent of McAllister Muisc Studio students — live at Bottom of the Hill, SF.",
-    "link": "https://www.bottomofthehill.com/calendar.html"
-  },
-  {
-    "title": "Finish Ticket",
-    "date": "2026-11-15",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Finish Ticket w/ Picture Atlantic, Field Medic — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261115.html"
-  },
-  {
-    "title": "Finish Ticket",
-    "date": "2026-11-16",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Finish Ticket w/ Picture Atlantic, Field Medic — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261116.html"
-  },
-  {
     "title": "Warp",
     "date": "2026-11-17",
     "time": "9:00 PM",
@@ -273,6 +185,28 @@
     "genre": "live music",
     "description": "Makeout Reef w/ Lovers Peak — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261208.html"
+  },
+  {
+    "title": "Mom Jeans",
+    "date": "2026-12-09",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Mom Jeans w/ Happy Diving — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261209.html"
+  },
+  {
+    "title": "Mom Jeans",
+    "date": "2026-12-10",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Mom Jeans w/ Happy Diving — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261210.html"
   },
   {
     "title": "Andre Nickatina",
