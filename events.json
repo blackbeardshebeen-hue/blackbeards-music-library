@@ -1,82 +1,5 @@
 [
   {
-    "title": "Warp",
-    "date": "2026-11-17",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Warp w/ Dinner Date, Crosswords — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261117.html"
-  },
-  {
-    "title": "Mild Universe",
-    "date": "2026-11-18",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Mild Universe w/ Joel Robinow, System Exclusive — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261118.html"
-  },
-  {
-    "title": "Ruby Ibarra",
-    "date": "2026-11-19",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Ruby Ibarra w/ Carl Angelo, Amihan — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261119.html"
-  },
-  {
-    "title": "Earthless",
-    "date": "2026-11-20",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Earthless w/ Terry Gross, Carlton Melton, Sasquatch Borracho — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261120.html"
-  },
-  {
-    "title": "Frightwig",
-    "date": "2026-11-21",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Frightwig w/ Class of '77 — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261121.html"
-  },
-  {
-    "title": "Verst",
-    "date": "2026-11-22",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Verst w/ Browntown West, Sweet Chariot — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261122.html"
-  },
-  {
-    "title": "Pedro the Lion",
-    "date": "2026-11-23",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Pedro the Lion w/ TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261123.html"
-  },
-  {
     "title": "Dr. Know",
     "date": "2026-11-27",
     "time": "9:00 PM",
@@ -262,6 +185,17 @@
     "genre": "live music",
     "description": "The Velvet Teen w/ Shutups, Pocket Full of Crumbs — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261215.html"
+  },
+  {
+    "title": "Sugar Candy Mountain",
+    "date": "2026-12-16",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Sugar Candy Mountain w/ The Breathing Room, Marika Christine — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261216.html"
   },
   {
     "title": "Christopher Owens",
