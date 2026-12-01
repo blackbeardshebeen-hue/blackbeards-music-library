@@ -1,38 +1,5 @@
 [
   {
-    "title": "Dr. Know",
-    "date": "2026-11-27",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Dr. Know w/ Switch Crooks, East Bay Underground — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261127.html"
-  },
-  {
-    "title": "The Inciters",
-    "date": "2026-11-28",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Inciters w/ The Fit, / Dion Garcia — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261128.html"
-  },
-  {
-    "title": "The Clarke Nova",
-    "date": "2026-11-29",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "The Clarke Nova w/ The Floorists, Very Paranoia — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261129.html"
-  },
-  {
     "title": "Fat, Evil Children",
     "date": "2026-12-01",
     "time": "9:00 PM",
@@ -218,6 +185,17 @@
     "genre": "live music",
     "description": "Two Gallants w/ TBA, TBA — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261218.html"
+  },
+  {
+    "title": "Like Roses",
+    "date": "2026-12-19",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Like Roses w/ Kiss the Scientist, Ikana — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261219.html"
   },
   {
     "title": "Just Friends",
