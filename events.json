@@ -1,71 +1,5 @@
 [
   {
-    "title": "Fat, Evil Children",
-    "date": "2026-12-01",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Fat, Evil Children w/ TBA, TBA — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261201.html"
-  },
-  {
-    "title": "Emo Night Karaoke",
-    "date": "2026-12-02",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Emo Night Karaoke live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261202.html"
-  },
-  {
-    "title": "Hazzard's Cure",
-    "date": "2026-12-03",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Hazzard's Cure w/ Genghis Bong and friends, Supernaut — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261203.html"
-  },
-  {
-    "title": "Ultra Q",
-    "date": "2026-12-04",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Ultra Q w/ Cross Stitch — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261204.html"
-  },
-  {
-    "title": "Sonny & His Rhinestone Sunsets",
-    "date": "2026-12-05",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Sonny & His Rhinestone Sunsets w/ Kelly McFarling, Noelle & the Deserters — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261205.html"
-  },
-  {
-    "title": "Spencer Noble",
-    "date": "2026-12-06",
-    "time": "9:00 PM",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "city": "san francisco",
-    "genre": "live music",
-    "description": "Spencer Noble w/ Nina Durango, Arcade 9, MC Stefan Aronson, / BlckSpkz — live at Bottom of the Hill, SF.",
-    "link": "http://www.bottomofthehill.com/20261206.html"
-  },
-  {
     "title": "Makeout Reef",
     "date": "2026-12-08",
     "time": "9:00 PM",
@@ -272,6 +206,17 @@
     "city": "san francisco",
     "genre": "live music",
     "description": "TBA w/ Devoted Fans, Funeral Cake, Sweetwater Black, Strange Cities, Sunday Artist, Mark Eitzel, Indianna Hale, Cowboy Beauty Queen — live at Bottom of the Hill, SF.",
+    "link": "http://www.bottomofthehill.com/20261227.html"
+  },
+  {
+    "title": "Secret Emchy Society",
+    "date": "2026-12-27",
+    "time": "9:00 PM",
+    "venue": "Bottom of the Hill",
+    "address": "1233 17th St, San Francisco, CA 94107",
+    "city": "san francisco",
+    "genre": "live music",
+    "description": "Secret Emchy Society w/ Devoted Fans, Funeral Cake, Sweetwater Black, Strange Cities, Sunday Artist, Mark Eitzel, Indianna Hale, Cowboy Beauty Queen, Lost Puppy Forever — live at Bottom of the Hill, SF.",
     "link": "http://www.bottomofthehill.com/20261227.html"
   },
   {
